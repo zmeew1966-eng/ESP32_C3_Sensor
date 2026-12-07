@@ -399,7 +399,7 @@ void app_main(void) {
         
         /* PATCH_DEEP_SLEEP: засыпаем до следующего измерения */
         ESP_LOGI(TAG, "Entering deep sleep for %d seconds", g_cfg.interval_s);
-        vTaskDelay(pdMS_TO_TICKS(800)); /* PATCH_RX_WINDOW: ждём команды от станции */
+        vTaskDelay(pdMS_TO_TICKS(10000)); /* PATCH_ACTIVE_WINDOW_10S: 10 сек для BOOT reset + RX window */
         esp_sleep_enable_timer_wakeup((uint64_t)g_cfg.interval_s * 1000000ULL);
         esp_deep_sleep_start();
     }
