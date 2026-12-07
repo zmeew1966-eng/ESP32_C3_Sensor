@@ -1,0 +1,14 @@
+﻿build/
+sdkconfig
+sdkconfig.old
+.idf_tool*.*
+dependencies.lock
+managed_components/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+.cache/
+.vscode/
+Thumbs.db
